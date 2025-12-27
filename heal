@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>John Doe</h1>
+        <p>Software Engineering Student | VIT Vellore</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            Hello! I am John Doe, a third-year Software Engineering student at VIT Vellore. 
+            I am passionate about web development, programming, and learning new technologies. 
+            I enjoy creating web applications and improving my coding skills every day.
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li>2019-2023: B.Tech in Software Engineering, VIT Vellore</li>
+            <li>2017-2019: Higher Secondary School, XYZ College</li>
+            <li>2015-2017: Secondary School, ABC School</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML5, CSS3</li>
+            <li>JavaScript Basics</li>
+            <li>Git and GitHub</li>
+            <li>Problem Solving</li>
+            <li>Basic PHP & MySQL</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <ol>
+            <li>
+                <strong>Habit Tracker Web App:</strong> A simple web app to track daily habits using HTML, CSS, and JavaScript.
+            </li>
+            <li>
+                <strong>Portfolio Website:</strong> My personal portfolio showcasing skills and projects (this page!).
+            </li>
+            <li>
+                <strong>Mini Calculator:</strong> A basic calculator web app built with HTML and JavaScript.
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Achievements</h2>
+        <ul>
+            <li>Winner of Coding Challenge 2023 at VIT Vellore</li>
+            <li>Participated in Hackathon 2022</li>
+            <li>Top 10 in inter-college coding competition</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Hobbies & Interests</h2>
+        <ul>
+            <li>Coding and Web Development</li>
+            <li>Reading Technology Blogs</li>
+            <li>Playing Chess</li>
+            <li>Listening to Music</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact Information</h2>
+        <p>Email: john.doe@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/johndoe" target="_blank">linkedin.com/in/johndoe</a></p>
+        <p>GitHub: <a href="https://github.com/johndoe" target="_blank">github.com/johndoe</a></p>
+    </section>
+
+    <section>
+        <h2>Declaration</h2>
+        <p>
+            I hereby declare that the information provided in this portfolio is true to the best of my knowledge.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 John Doe | Personal Portfolio Web Application</p>
+    </footer>
+
+</body>
+</html>
